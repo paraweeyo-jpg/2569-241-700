@@ -17,3 +17,4 @@ console.log(typeof { name: 'Mike' })
 let nothing
 console.log(typeof nothing)
 
+
