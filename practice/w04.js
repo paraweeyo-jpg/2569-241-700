@@ -35,4 +35,49 @@ const y = '2'
 console.log(x + y)
 console.log(Number(x) + Number(y))
 
+//เพิ่มเติม 2 เงื่อนไข
+console.log(5 == '5', 5 === '5')
+
+const age = 20
+const hasCard = false
+console.log(age >= 18 && hasCard, age >= 18 || hasCard, !hasCard)
+const nikename = ''
+if (!nikename) {
+    console.log('ยังไม่ได้ใส่ชื่อเล่น')
+}
+
+const calculateGraade = (point) => {
+    if (point >= 90) {
+        return 'A'
+    } else if (point >= 80) {
+        return 'B'
+    } else if (point >= 70) {
+        return 'C'
+    } else if (point >= 60) {
+        return 'D'
+    } else {
+        return 'F'
+    }
+}
+console.log(95, calculateGraade(95))
+console.log(80, calculateGraade(80))
+console.log(79, calculateGraade(79))
+console.log(60, calculateGraade(60))
+console.log(59, calculateGraade(59))
+
+const day = 2
+switch (day) {
+    case 1:
+        console.log('Monday')
+        break
+    case 2:
+        console.log('Tuesday')
+        break
+    case 3:
+        console.log('Wednesday')
+        break
+    default:
+        console.log('Invalid day')
+}
+
 
