@@ -17,4 +17,22 @@ console.log(typeof { name: 'Mike' })
 let nothing
 console.log(typeof nothing)
 
+//เพิ่มเติม 1 operatorและข้อความ
+const a = 12
+const b = 5
+console.log(a + b, a - b, a * b, a / b, a % b)
+console.log(2 + 3 * 4)
+console.log((2 + 3) * 4)
+console.log(2 * (12 - 5) / 2)
+
+const frist = 'mike'
+const last = 'test'
+console.log(frist + ' ' + last)
+console.log(`สวัสดี ${frist} ${last}`)
+
+const x = '1'
+const y = '2'
+console.log(x + y)
+console.log(Number(x) + Number(y))
+
 
