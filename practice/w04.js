@@ -80,4 +80,23 @@ switch (day) {
         console.log('Invalid day')
 }
 
+//เพิ่มเติม 3 ลูป
+let round = 0
+while (round < 3) {
+    console.log('round:', round)
+    round++
+}
+
+for (let n = 1; n < 12; n++) {
+    console.log(`2 x ${n} = ${2 * n}`)
+}
+
+let evenCout = 0
+for (let n = 1; n <= 20; n++) {
+    if (n % 2 === 0) {
+        evenCout++
+    }
+}
+console.log('เลขคู่ 1-20 มี', evenCout, 'ตัว')
+
 
